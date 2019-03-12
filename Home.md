@@ -72,3 +72,20 @@
 ## Tree Updates
 * Data quality / linking tree updates to correct tree using GPS
 * Identify Tree Growth
+
+# User Profile: 
+Jermey, 
+Organizer/project oversight for large planting operation in Africa. Got his masters in Environmental engineering and forestry. Employees hundred of people to plant trees and to grow them in nurseries. 
+
+* Needs some basic numbers
+* Survival rates / per planter 
+* Species diversification stats etc. 
+* What are the primary factors determining it’s survival?
+
+
+Ezra, 
+* Screens at new photos uploaded to the database.
+* Knows who planted what where
+* Assigning tokens... 
+* Mark trees as sponsored until... 
+* Pay Planters
