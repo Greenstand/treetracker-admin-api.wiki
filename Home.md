@@ -1,4 +1,4 @@
-# Treetracker-Admin API 
+## Treetracker-Admin API 
 
 ## /trees
 ### GET 
@@ -6,7 +6,7 @@
 - [[pagination]] - `trees?startIndex={X}&page_size={Y}` 
 
 
-## Welcome to the treetracker-admin wiki!
+# Welcome to the treetracker-admin wiki!
 
 ### Users
 * GreenStand Admin
