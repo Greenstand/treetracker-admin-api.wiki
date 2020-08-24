@@ -33,9 +33,9 @@
 * Species
 * Organization
 
-### Create Badge 
+~### Create Badge 
 (example: http://www.treetracker.org/?token=ZavenArra)
-* Link tree to a donor's account 
+* Link tree to a donor's account~
 
 ### Remove image/data point from scanning images based on
 * Image quality
