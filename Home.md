@@ -1,7 +1,8 @@
 ## Treetracker-Admin API 
 
 ## Adminstration
-[[meeting minutes]]
+- [[meeting minutes]]
+- All team meeting schedules are kept up to date here: https://github.com/Greenstand/Development-Overview/wiki/Teams
 
 ## /trees
 ### GET 
